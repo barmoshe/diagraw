@@ -79,3 +79,7 @@ build for a root domain.
 ## License
 
 [MIT](LICENSE) © Bar Moshe
+
+---
+
+Built by [Bar Moshe](https://bar-builds.com/?src=gh-diagraw)
